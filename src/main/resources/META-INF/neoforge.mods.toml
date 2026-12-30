@@ -1,0 +1,32 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "iswydt"
+version = "1.0.5-alpha.1"
+displayName = "I See What You Did There! (UNOFFICIAL)"
+logoFile="icon.png"
+authors = "Khajiitos, JustHari01 (unofficial port)"
+displayURL="https://github.com/Khajiitos/ISWYDT"
+description = '''Makes mobs react to indirect damage sources, like fire or lava.'''
+
+[[mixins]]
+config="iswydt.mixins.json"
+
+[[mixins]]
+config="iswydt.neoforge.mixins.json"
+
+[[dependencies.iswydt]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.268]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.iswydt]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"

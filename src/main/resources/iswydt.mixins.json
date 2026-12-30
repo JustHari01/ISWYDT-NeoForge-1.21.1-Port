@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "me.khajiitos.iswydt.common.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "BaseFireBlockMixin",
+    "BlockMixin",
+    "CreeperMixin",
+    "EnderManMixin",
+    "EntityMixin",
+    "FallingBlockEntityMixin",
+    "FallingBlockMixin",
+    "LevelMixin",
+    "LivingEntityMixin"
+  ]
+}
